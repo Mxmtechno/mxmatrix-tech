@@ -6,18 +6,18 @@
   <title>MxMatrix Tech | Smart Film PDLC & Logistics</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@0.460.0"></script>
   <style>
     body {
-      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
-      background-color: #0b0d0c;
+      font-family: 'Tajawal', 'Plus Jakarta Sans', sans-serif;
+      background-color: #090c0e;
       color: #f3f4f6;
     }
 
     html[dir="ltr"] body {
-      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif;
     }
 
     .pdlc-glass {
@@ -25,37 +25,38 @@
     }
 
     .pdlc-frosted {
-      backdrop-filter: blur(22px) saturate(1.15);
-      -webkit-backdrop-filter: blur(22px) saturate(1.15);
-      background-color: rgba(226, 232, 224, 0.72);
+      backdrop-filter: blur(22px) saturate(1.18);
+      -webkit-backdrop-filter: blur(22px) saturate(1.18);
+      background-color: rgba(224, 244, 248, 0.72);
     }
 
     .pdlc-clear {
       backdrop-filter: blur(0px) saturate(1);
       -webkit-backdrop-filter: blur(0px) saturate(1);
-      background-color: rgba(11, 13, 12, 0.04);
+      background-color: rgba(9, 12, 14, 0.04);
     }
   </style>
 </head>
-<body class="bg-[#0b0d0c] text-gray-100 selection:bg-[#6b7f3e] selection:text-white">
+<body class="bg-[#090c0e] text-gray-100 selection:bg-[#06b6d4] selection:text-zinc-950">
 
   <!-- الشريط العلوي (Navbar) -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-[#0b0d0c]/90 backdrop-blur-md border-b border-zinc-800/80">
+  <header class="fixed top-0 inset-x-0 z-50 bg-[#090c0e]/90 backdrop-blur-md border-b border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
       <!-- الشعار -->
       <a href="#home" class="flex items-center gap-3 shrink-0">
-        <div class="w-11 h-11 rounded-xl bg-zinc-900 border border-[#6b7f3e]/50 p-1.5 flex items-center justify-center overflow-hidden">
-          <!-- [1] صورة الشعار: استبدل الرابط بمسار شعارك داخل مجلد images مثل images/logo.png -->
+        <div class="w-11 h-11 rounded-xl bg-zinc-900 border border-[#06b6d4]/50 p-1.5 flex items-center justify-center overflow-hidden shadow-md shadow-[#06b6d4]/10">
+          <!-- [1] صورة الشعار المحلية: ضع ملف الشعار داخل مجلد images بالاسم logo.png -->
           <img
             id="brand-logo"
-            src="https://placehold.co/120x120/18181b/8ba352?text=MxM"
+            src="images/logo.png"
+            onerror="this.onerror=null;this.src='https://placehold.co/120x120/0f172a/22d3ee?text=MxM';"
             alt="MxMatrix Tech Logo"
             class="w-full h-full object-contain"
           />
         </div>
         <div>
           <span class="block text-base sm:text-lg font-extrabold tracking-wide text-white leading-none">
-            MxMatrix <span class="text-[#8ba352]">Tech</span>
+            MxMatrix <span class="text-[#22d3ee]">Tech</span>
           </span>
           <span class="text-[11px] text-zinc-400">Smart Film PDLC & Logistics</span>
         </div>
@@ -63,11 +64,11 @@
 
       <!-- روابط التنقل -->
       <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-zinc-300">
-        <a href="#home" data-i18n="nav_home" class="hover:text-[#8ba352] transition">الرئيسية</a>
-        <a href="#simulator" data-i18n="nav_sim" class="hover:text-[#8ba352] transition">تجربة الزجاج الذكي</a>
-        <a href="#about" data-i18n="nav_about" class="hover:text-[#8ba352] transition">من نحن</a>
-        <a href="#services" data-i18n="nav_services" class="hover:text-[#8ba352] transition">المنتجات واللوجستيك</a>
-        <a href="#gallery" data-i18n="nav_gallery" class="hover:text-[#8ba352] transition">معرض الأعمال</a>
+        <a href="#home" data-i18n="nav_home" class="hover:text-[#22d3ee] transition">الرئيسية</a>
+        <a href="#simulator" data-i18n="nav_sim" class="hover:text-[#22d3ee] transition">تجربة الزجاج الذكي</a>
+        <a href="#about" data-i18n="nav_about" class="hover:text-[#22d3ee] transition">من نحن</a>
+        <a href="#services" data-i18n="nav_services" class="hover:text-[#22d3ee] transition">المنتجات واللوجستيك</a>
+        <a href="#gallery" data-i18n="nav_gallery" class="hover:text-[#22d3ee] transition">معرض الأعمال</a>
       </nav>
 
       <!-- أزرار اللغة وطلب السعر -->
@@ -75,11 +76,11 @@
         <button
           id="lang-toggle-btn"
           type="button"
-          class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-bold text-[#9bb55e] transition cursor-pointer"
+          class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-[#22d3ee]/50 text-xs font-bold text-[#67e8f9] transition cursor-pointer"
         >
           English
         </button>
-        <a href="#contact" data-i18n="cta_quote" class="px-4 sm:px-5 py-2.5 rounded-xl bg-[#6b7f3e] hover:bg-[#7d9449] text-white text-xs sm:text-sm font-bold transition shadow-lg shadow-[#6b7f3e]/20">
+        <a href="#contact" data-i18n="cta_quote" class="px-4 sm:px-5 py-2.5 rounded-xl bg-[#0891b2] hover:bg-[#06b6d4] text-white text-xs sm:text-sm font-bold transition shadow-lg shadow-[#06b6d4]/20">
           اطلب عرض سعر
         </a>
         <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-300" aria-label="Menu">
@@ -90,37 +91,37 @@
 
     <!-- قائمة الجوال -->
     <div id="mobile-menu" class="hidden lg:hidden bg-zinc-950 border-b border-zinc-800 px-6 py-4 space-y-3 text-sm font-semibold">
-      <a href="#home" data-i18n="nav_home" class="block py-1.5 text-zinc-300 hover:text-[#8ba352]">الرئيسية</a>
-      <a href="#simulator" data-i18n="nav_sim" class="block py-1.5 text-zinc-300 hover:text-[#8ba352]">تجربة الزجاج الذكي</a>
-      <a href="#about" data-i18n="nav_about" class="block py-1.5 text-zinc-300 hover:text-[#8ba352]">من نحن</a>
-      <a href="#services" data-i18n="nav_services" class="block py-1.5 text-zinc-300 hover:text-[#8ba352]">المنتجات واللوجستيك</a>
-      <a href="#gallery" data-i18n="nav_gallery" class="block py-1.5 text-zinc-300 hover:text-[#8ba352]">معرض الأعمال</a>
-      <a href="#contact" data-i18n="cta_quote" class="block py-1.5 text-[#8ba352]">اطلب عرض سعر</a>
+      <a href="#home" data-i18n="nav_home" class="block py-1.5 text-zinc-300 hover:text-[#22d3ee]">الرئيسية</a>
+      <a href="#simulator" data-i18n="nav_sim" class="block py-1.5 text-zinc-300 hover:text-[#22d3ee]">تجربة الزجاج الذكي</a>
+      <a href="#about" data-i18n="nav_about" class="block py-1.5 text-zinc-300 hover:text-[#22d3ee]">من نحن</a>
+      <a href="#services" data-i18n="nav_services" class="block py-1.5 text-zinc-300 hover:text-[#22d3ee]">المنتجات واللوجستيك</a>
+      <a href="#gallery" data-i18n="nav_gallery" class="block py-1.5 text-zinc-300 hover:text-[#22d3ee]">معرض الأعمال</a>
+      <a href="#contact" data-i18n="cta_quote" class="block py-1.5 text-[#22d3ee]">اطلب عرض سعر</a>
     </div>
   </header>
 
   <!-- القسم الرئيسي (Hero) -->
   <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(107,127,62,0.16),transparent_50%)] pointer-events-none"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(6,182,212,0.16),transparent_50%)] pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-semibold text-[#9bb55e] mb-6">
-          <span class="w-2 h-2 rounded-full bg-[#8ba352] animate-pulse"></span>
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-[#06b6d4]/30 text-xs font-semibold text-[#67e8f9] mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#22d3ee] animate-pulse"></span>
           <span data-i18n="hero_badge">تقنيات التحكم بالخصوصية وسلاسل الإمداد الذكية</span>
         </div>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
           <span data-i18n="hero_title_1">تحكّم في خصوصية مساحتك بلمسة زر مع</span>
-          <span class="text-[#8ba352]">MxMatrix Tech</span>
+          <span class="text-[#22d3ee]">MxMatrix Tech</span>
         </h1>
         <p data-i18n="hero_desc" class="text-lg text-zinc-400 leading-relaxed mb-8">
           نقدم حلول أفلام والزجاج الذكي بتقنية PDLC للمكاتب، المعارض، المستشفيات، والمنازل، مدعومة بمنظومة لوجستية متكاملة تشمل القص الرقمي CNC، التوريد السريع، والتركيب الاحترافي.
         </p>
         <div class="flex flex-wrap items-center gap-4">
-          <a href="#simulator" class="px-7 py-3.5 rounded-xl bg-[#6b7f3e] hover:bg-[#7d9449] text-white font-bold transition flex items-center gap-2">
+          <a href="#simulator" class="px-7 py-3.5 rounded-xl bg-[#0891b2] hover:bg-[#06b6d4] text-white font-bold transition flex items-center gap-2 shadow-lg shadow-[#06b6d4]/20">
             <i data-lucide="sparkles" class="w-5 h-5"></i>
             <span data-i18n="hero_btn_sim">جرّب المحاكي التفاعلي</span>
           </a>
-          <a href="#gallery" data-i18n="hero_btn_gallery" class="px-7 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-bold transition">
+          <a href="#gallery" data-i18n="hero_btn_gallery" class="px-7 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 hover:border-[#22d3ee]/40 text-zinc-200 font-bold transition">
             استعرض أعمالنا ومنتجاتنا
           </a>
         </div>
@@ -133,14 +134,14 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
         <div>
-          <span data-i18n="sim_tag" class="text-xs font-bold tracking-wider uppercase text-[#8ba352]">محاكي تقنية PDLC</span>
+          <span data-i18n="sim_tag" class="text-xs font-bold tracking-wider uppercase text-[#22d3ee]">محاكي تقنية PDLC</span>
           <h2 data-i18n="sim_title" class="text-3xl font-extrabold text-white mt-1">اختبر التحول بين الخصوصية والشفافية</h2>
           <p data-i18n="sim_sub" class="text-zinc-400 text-sm mt-2">اختر نوع المكان ثم اضغط على زر التشغيل لإزالة الضباب ومشاهدة المكان خلف الزجاج.</p>
         </div>
 
         <!-- أزرار اختيار البيئة -->
         <div class="flex flex-wrap gap-2" id="scene-selector">
-          <button type="button" data-scene="office" class="scene-btn active px-4 py-2 rounded-xl text-sm font-bold bg-[#6b7f3e] text-white border border-[#8ba352] transition flex items-center gap-2 cursor-pointer">
+          <button type="button" data-scene="office" class="scene-btn active px-4 py-2 rounded-xl text-sm font-bold bg-[#0891b2] text-white border border-[#22d3ee] transition flex items-center gap-2 cursor-pointer">
             <i data-lucide="briefcase" class="w-4 h-4"></i>
             <span data-i18n="scene_office">مكتب إداري</span>
           </button>
@@ -162,18 +163,18 @@
       <!-- إطار المحاكي -->
       <div class="relative rounded-3xl overflow-hidden border-2 border-zinc-800 bg-zinc-900 shadow-2xl">
         <div class="relative h-[430px] sm:h-[520px] w-full">
-          <!-- [2] الصورة الافتراضية للمحاكي (المكتب) -->
+          <!-- [2] الصورة الافتراضية للمحاكي: images/office.jpg -->
           <img
             id="simulator-img"
-            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80"
+            src="images/office.jpg"
             alt="Smart Glass Scene"
             class="w-full h-full object-cover"
           />
 
           <!-- طبقة الزجاج الذكي PDLC -->
           <div id="pdlc-overlay" class="pdlc-glass pdlc-frosted absolute inset-0 flex flex-col items-center justify-center p-6 text-center z-10">
-            <div id="frosted-badge" class="bg-zinc-950/85 backdrop-blur-md border border-zinc-700 px-6 py-4 rounded-2xl max-w-md shadow-xl transition-all duration-500">
-              <span id="state-pill" class="inline-block px-3 py-1 rounded-full bg-zinc-800 text-zinc-300 text-xs font-bold mb-2">
+            <div id="frosted-badge" class="bg-zinc-950/85 backdrop-blur-md border border-[#22d3ee]/30 px-6 py-4 rounded-2xl max-w-md shadow-xl transition-all duration-500">
+              <span id="state-pill" class="inline-block px-3 py-1 rounded-full bg-zinc-800 text-[#67e8f9] text-xs font-bold mb-2">
                 OFF - وضع الخصوصية
               </span>
               <h3 id="scene-title" class="text-xl font-bold text-white">مكتب إداري واجتماعات</h3>
@@ -196,7 +197,7 @@
             <button
               id="toggle-pdlc-btn"
               type="button"
-              class="px-6 py-2.5 rounded-xl bg-[#6b7f3e] hover:bg-[#7d9449] text-white font-bold text-sm transition flex items-center gap-2 shadow-lg cursor-pointer"
+              class="px-6 py-2.5 rounded-xl bg-[#0891b2] hover:bg-[#06b6d4] text-white font-bold text-sm transition flex items-center gap-2 shadow-lg shadow-[#06b6d4]/20 cursor-pointer"
             >
               <i data-lucide="power" class="w-4 h-4"></i>
               <span id="toggle-btn-label">تشغيل الشفافية (ON)</span>
@@ -212,45 +213,45 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div>
-          <span data-i18n="about_tag" class="text-xs font-bold tracking-wider uppercase text-[#8ba352]">من نحن</span>
+          <span data-i18n="about_tag" class="text-xs font-bold tracking-wider uppercase text-[#22d3ee]">من نحن</span>
           <h2 data-i18n="about_title" class="text-3xl font-extrabold text-white mt-2 mb-5">نجمع بين هندسة الزجاج الذكي ودقة الإمداد اللوجستي</h2>
           <p data-i18n="about_desc" class="text-zinc-400 leading-relaxed mb-6">
             تقدم MxMatrix Tech حلول أفلام والزجاج الذكي PDLC للمشاريع التجارية والطبية والسكنية، مع إدارة كاملة لسلسلة التوريد من القياس والقص الرقمي CNC إلى التغليف والشحن والتركيب.
           </p>
           <div class="grid grid-cols-3 gap-4 pt-4 border-t border-zinc-800">
             <div>
-              <span class="block text-2xl font-extrabold text-[#8ba352]">+98%</span>
+              <span class="block text-2xl font-extrabold text-[#22d3ee]">+98%</span>
               <span data-i18n="stat_clarity" class="text-xs text-zinc-400">نقاء الرؤية عند التشغيل</span>
             </div>
             <div>
-              <span class="block text-2xl font-extrabold text-[#8ba352]">&lt; 0.1s</span>
+              <span class="block text-2xl font-extrabold text-[#22d3ee]">&lt; 0.1s</span>
               <span data-i18n="stat_speed" class="text-xs text-zinc-400">سرعة التحول الفوري</span>
             </div>
             <div>
-              <span class="block text-2xl font-extrabold text-[#8ba352]">100%</span>
+              <span class="block text-2xl font-extrabold text-[#22d3ee]">100%</span>
               <span data-i18n="stat_logistics" class="text-xs text-zinc-400">تغطية لوجستية للمشاريع</span>
             </div>
           </div>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-4">
-          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800">
-            <i data-lucide="shield-check" class="w-8 h-8 text-[#8ba352] mb-4"></i>
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
+            <i data-lucide="shield-check" class="w-8 h-8 text-[#22d3ee] mb-4"></i>
             <h3 data-i18n="f1_title" class="text-lg font-bold text-white mb-2">جودة معتمدة</h3>
             <p data-i18n="f1_desc" class="text-sm text-zinc-400">مقاومة عالية للأشعة فوق البنفسجية وعمر تشغيلي يتجاوز 80,000 ساعة.</p>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800">
-            <i data-lucide="truck" class="w-8 h-8 text-[#8ba352] mb-4"></i>
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
+            <i data-lucide="truck" class="w-8 h-8 text-[#22d3ee] mb-4"></i>
             <h3 data-i18n="f2_title" class="text-lg font-bold text-white mb-2">لوجستيك متكامل</h3>
             <p data-i18n="f2_desc" class="text-sm text-zinc-400">تجهيز الشحنات بأطوال مخصصة وتغليف آمن حتى موقع المشروع.</p>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800">
-            <i data-lucide="cpu" class="w-8 h-8 text-[#8ba352] mb-4"></i>
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
+            <i data-lucide="cpu" class="w-8 h-8 text-[#22d3ee] mb-4"></i>
             <h3 data-i18n="f3_title" class="text-lg font-bold text-white mb-2">تحكم ذكي متعدد</h3>
             <p data-i18n="f3_desc" class="text-sm text-zinc-400">تحكم عبر الريموت، مفاتيح الجدار، أو أنظمة المنزل الذكي.</p>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800">
-            <i data-lucide="scissors" class="w-8 h-8 text-[#8ba352] mb-4"></i>
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
+            <i data-lucide="scissors" class="w-8 h-8 text-[#22d3ee] mb-4"></i>
             <h3 data-i18n="f4_title" class="text-lg font-bold text-white mb-2">قص CNC حسب الطلب</h3>
             <p data-i18n="f4_desc" class="text-sm text-zinc-400">تفصيل دقيق للأشكال الهندسية والمقاسات قبل التوريد.</p>
           </div>
@@ -263,29 +264,29 @@
   <section id="services" class="py-20 bg-zinc-950/70 border-y border-zinc-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <span data-i18n="srv_tag" class="text-xs font-bold tracking-wider uppercase text-[#8ba352]">منتجاتنا وخدماتنا</span>
+        <span data-i18n="srv_tag" class="text-xs font-bold tracking-wider uppercase text-[#22d3ee]">منتجاتنا وخدماتنا</span>
         <h2 data-i18n="srv_title" class="text-3xl font-extrabold text-white mt-2">حلول متكاملة من المصنع إلى موقع التركيب</h2>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#6b7f3e]/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-[#6b7f3e]/15 text-[#8ba352] flex items-center justify-center mb-5">
+        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/60 transition">
+          <div class="w-12 h-12 rounded-xl bg-[#06b6d4]/15 text-[#22d3ee] flex items-center justify-center mb-5">
             <i data-lucide="layers" class="w-6 h-6"></i>
           </div>
           <h3 data-i18n="s1_title" class="text-xl font-bold text-white mb-3">فيلم PDLC ذاتي اللصق</h3>
           <p data-i18n="s1_desc" class="text-sm text-zinc-400 leading-relaxed">يُركَّب مباشرة على الزجاج القائم بسرعة ودون تكسير أو تفكيك الواجهات.</p>
         </div>
 
-        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#6b7f3e]/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-[#6b7f3e]/15 text-[#8ba352] flex items-center justify-center mb-5">
+        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/60 transition">
+          <div class="w-12 h-12 rounded-xl bg-[#06b6d4]/15 text-[#22d3ee] flex items-center justify-center mb-5">
             <i data-lucide="app-window" class="w-6 h-6"></i>
           </div>
           <h3 data-i18n="s2_title" class="text-xl font-bold text-white mb-3">الزجاج الذكي المصفح</h3>
           <p data-i18n="s2_desc" class="text-sm text-zinc-400 leading-relaxed">طبقة PDLC مدمجة بين ألواح الزجاج لعزل صوتي وحراري أعلى ومتانة فائقة.</p>
         </div>
 
-        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#6b7f3e]/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-[#6b7f3e]/15 text-[#8ba352] flex items-center justify-center mb-5">
+        <div class="p-7 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/60 transition">
+          <div class="w-12 h-12 rounded-xl bg-[#06b6d4]/15 text-[#22d3ee] flex items-center justify-center mb-5">
             <i data-lucide="package-check" class="w-6 h-6"></i>
           </div>
           <h3 data-i18n="s3_title" class="text-xl font-bold text-white mb-3">التوريد اللوجستي والمحولات</h3>
@@ -300,44 +301,59 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
         <div>
-          <span data-i18n="gal_tag" class="text-xs font-bold tracking-wider uppercase text-[#8ba352]">معرض الأعمال والمنتجات</span>
+          <span data-i18n="gal_tag" class="text-xs font-bold tracking-wider uppercase text-[#22d3ee]">معرض الأعمال والمنتجات</span>
           <h2 data-i18n="gal_title" class="text-3xl font-extrabold text-white mt-2">نماذج من تطبيقاتنا ومنتجاتنا</h2>
         </div>
-        <p data-i18n="gal_note" class="text-xs text-zinc-400">يمكنك استبدال روابط الصور أدناه بمسارات صورك مثل images/work1.jpg</p>
+        <p data-i18n="gal_note" class="text-xs text-zinc-400">ضع ملفات صورك داخل مجلد images بالأسماء: work1.jpg و work2.jpg و work3.jpg</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- [3-أ] -->
-        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800">
+        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
           <div class="h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80" alt="Office Glass" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img
+              src="images/work1.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80';"
+              alt="Office Glass"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
           </div>
           <div class="p-5">
-            <span data-i18n="g1_cat" class="text-xs font-bold text-[#8ba352]">مكاتب وشركات</span>
+            <span data-i18n="g1_cat" class="text-xs font-bold text-[#22d3ee]">مكاتب وشركات</span>
             <h3 data-i18n="g1_title" class="text-lg font-bold text-white mt-1">قواطع غرف الاجتماعات</h3>
             <p data-i18n="g1_desc" class="text-xs text-zinc-400 mt-1">توريد وتركيب فيلم PDLC أبيض حليبي بمساحة 85 م².</p>
           </div>
         </div>
 
         <!-- [3-ب] -->
-        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800">
+        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
           <div class="h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Healthcare Glass" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img
+              src="images/work2.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80';"
+              alt="Healthcare Glass"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
           </div>
           <div class="p-5">
-            <span data-i18n="g2_cat" class="text-xs font-bold text-[#8ba352]">القطاع الطبي</span>
+            <span data-i18n="g2_cat" class="text-xs font-bold text-[#22d3ee]">القطاع الطبي</span>
             <h3 data-i18n="g2_title" class="text-lg font-bold text-white mt-1">واجهات غرف العناية والعيادات</h3>
             <p data-i18n="g2_desc" class="text-xs text-zinc-400 mt-1">بديل صحي وسهل التعقيم عن الستائر التقليدية في المستشفيات.</p>
           </div>
         </div>
 
         <!-- [3-ج] -->
-        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800">
+        <div class="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-[#06b6d4]/40 transition">
           <div class="h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Logistics Supply" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img
+              src="images/work3.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80';"
+              alt="Logistics Supply"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
           </div>
           <div class="p-5">
-            <span data-i18n="g3_cat" class="text-xs font-bold text-[#8ba352]">الإمداد واللوجستيك</span>
+            <span data-i18n="g3_cat" class="text-xs font-bold text-[#22d3ee]">الإمداد واللوجستيك</span>
             <h3 data-i18n="g3_title" class="text-lg font-bold text-white mt-1">تجهيز وشحن رولات PDLC</h3>
             <p data-i18n="g3_desc" class="text-xs text-zinc-400 mt-1">تغليف صناعي مخصص مع محولات الطاقة وجاهزية التركيب الفوري.</p>
           </div>
@@ -351,26 +367,26 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="rounded-3xl bg-zinc-900 border border-zinc-800 p-8 sm:p-10">
         <div class="text-center mb-8">
-          <span data-i18n="cnt_tag" class="text-xs font-bold uppercase text-[#8ba352]">تواصل معنا</span>
+          <span data-i18n="cnt_tag" class="text-xs font-bold uppercase text-[#22d3ee]">تواصل معنا</span>
           <h2 data-i18n="cnt_title" class="text-3xl font-extrabold text-white mt-1">اطلب استشارة فنية أو عرض سعر لمشروعك</h2>
           <p data-i18n="cnt_sub" class="text-sm text-zinc-400 mt-2">أدخل تفاصيل مشروعك أو المساحة التقريبية وسيتواصل معك فريقنا الهندسي.</p>
         </div>
 
         <form id="contact-form" class="grid sm:grid-cols-2 gap-4">
-          <input data-i18n-placeholder="p_name" type="text" required placeholder="الاسم الكامل / اسم الشركة" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#8ba352]" />
-          <input data-i18n-placeholder="p_phone" type="tel" required placeholder="رقم الجوال" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#8ba352]" />
-          <select class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-zinc-300 focus:outline-none focus:border-[#8ba352]">
+          <input data-i18n-placeholder="p_name" type="text" required placeholder="الاسم الكامل / اسم الشركة" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#22d3ee]" />
+          <input data-i18n-placeholder="p_phone" type="tel" required placeholder="رقم الجوال" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#22d3ee]" />
+          <select class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-zinc-300 focus:outline-none focus:border-[#22d3ee]">
             <option data-i18n="opt_1">نوع الطلب: توريد وتركيب فيلم PDLC</option>
             <option data-i18n="opt_2">نوع الطلب: زجاج ذكي مصفح</option>
             <option data-i18n="opt_3">نوع الطلب: توريد جملة / لوجستيك للمشاريع</option>
           </select>
-          <input data-i18n-placeholder="p_area" type="text" placeholder="المساحة التقديرية (م²)" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#8ba352]" />
-          <textarea data-i18n-placeholder="p_notes" rows="3" placeholder="تفاصيل إضافية عن المشروع..." class="sm:col-span-2 w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#8ba352]"></textarea>
-          <button data-i18n="submit" type="submit" class="sm:col-span-2 py-3.5 rounded-xl bg-[#6b7f3e] hover:bg-[#7d9449] text-white font-bold transition cursor-pointer">
+          <input data-i18n-placeholder="p_area" type="text" placeholder="المساحة التقديرية (م²)" class="w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#22d3ee]" />
+          <textarea data-i18n-placeholder="p_notes" rows="3" placeholder="تفاصيل إضافية عن المشروع..." class="sm:col-span-2 w-full px-4 py-3 rounded-xl bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-[#22d3ee]"></textarea>
+          <button data-i18n="submit" type="submit" class="sm:col-span-2 py-3.5 rounded-xl bg-[#0891b2] hover:bg-[#06b6d4] text-white font-bold transition shadow-lg shadow-[#06b6d4]/20 cursor-pointer">
             إرسال الطلب
           </button>
         </form>
-        <p id="form-feedback" data-i18n="sent" class="hidden text-center text-sm font-bold text-[#9bb55e] mt-4">
+        <p id="form-feedback" data-i18n="sent" class="hidden text-center text-sm font-bold text-[#67e8f9] mt-4">
           تم استلام طلبك بنجاح! سيتواصل معك فريق MxMatrix Tech قريباً.
         </p>
       </div>
@@ -388,32 +404,35 @@
     const mobileMenu = document.getElementById('mobile-menu');
     mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
 
-    // [2] صور المحاكي الأربعة (مكتب، معرض، غرفة بيت، مستشفى)
-    // استبدل الروابط بمسارات صورك المحلية داخل مجلد images مثل: 'images/office.jpg'
+    // [2] صور المحاكي الأربعة المحلية داخل مجلد images
     const scenes = {
       office: {
-        img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80',
+        img: 'images/office.jpg',
+        fallbackImg: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80',
         arTitle: 'مكتب إداري واجتماعات',
         arDesc: 'تحول فوري من مساحة مفتوحة إلى خصوصية تامة بضغطة زر.',
         enTitle: 'Executive Office & Boardroom',
         enDesc: 'Instant switch from open space to full privacy at one touch.'
       },
       showroom: {
-        img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80',
+        img: 'images/showroom.jpg',
+        fallbackImg: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80',
         arTitle: 'معرض تجاري / محل',
         arDesc: 'تحكم ذكي في واجهة العرض والخصوصية أثناء التجهيز.',
         enTitle: 'Retail Showroom / Storefront',
         enDesc: 'Smart control over display visibility and privacy.'
       },
       home: {
-        img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80',
+        img: 'images/home.jpg',
+        fallbackImg: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80',
         arTitle: 'غرفة منزلية',
         arDesc: 'إضاءة طبيعية نهاراً وخصوصية مريحة ليلاً بدون ستائر.',
         enTitle: 'Home Living / Suite',
         enDesc: 'Natural daylight by day and effortless privacy by night.'
       },
       hospital: {
-        img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80',
+        img: 'images/hospital.jpg',
+        fallbackImg: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80',
         arTitle: 'مستشفى / عيادة',
         arDesc: 'خصوصية وتعقيم عالٍ لغرف الفحص والعناية.',
         enTitle: 'Hospital / Clinic Room',
@@ -467,7 +486,7 @@
         s3_desc: 'توريد الرولات الكاملة، المحولات الكهربائية المعتمدة، وملحقات التركيب للمشاريع.',
         gal_tag: 'معرض الأعمال والمنتجات',
         gal_title: 'نماذج من تطبيقاتنا ومنتجاتنا',
-        gal_note: 'يمكنك استبدال روابط الصور أدناه بمسارات صورك مثل images/work1.jpg',
+        gal_note: 'ضع ملفات صورك داخل مجلد images بالأسماء: work1.jpg و work2.jpg و work3.jpg',
         g1_cat: 'مكاتب وشركات',
         g1_title: 'قواطع غرف الاجتماعات',
         g1_desc: 'توريد وتركيب فيلم PDLC أبيض حليبي بمساحة 85 م².',
@@ -542,7 +561,7 @@
         s3_desc: 'Full rolls, certified transformers, and wiring accessories for contractors and projects.',
         gal_tag: 'PROJECTS & PRODUCTS',
         gal_title: 'Selected Applications & Supply',
-        gal_note: 'Replace image URLs below with local paths like images/work1.jpg',
+        gal_note: 'Place your images inside images/ named: work1.jpg, work2.jpg, work3.jpg',
         g1_cat: 'Commercial Offices',
         g1_title: 'Smart Meeting Room Partitions',
         g1_desc: 'Supply and installation of milky-white PDLC film across 85 sqm.',
@@ -595,7 +614,12 @@
       const t = dict[currentLang];
       const s = scenes[currentScene];
 
+      simulatorImg.onerror = () => {
+        simulatorImg.onerror = null;
+        simulatorImg.src = s.fallbackImg;
+      };
       simulatorImg.src = s.img;
+
       sceneTitle.textContent = currentLang === 'ar' ? s.arTitle : s.enTitle;
       sceneDesc.textContent = currentLang === 'ar' ? s.arDesc : s.enDesc;
       document.getElementById('power-note').textContent = t.power_note;
@@ -607,7 +631,7 @@
         toggleBtnLabel.textContent = t.btn_off;
         statePill.textContent = t.on_pill;
         statusDot.classList.remove('bg-amber-500');
-        statusDot.classList.add('bg-[#8ba352]');
+        statusDot.classList.add('bg-[#22d3ee]');
         statusText.textContent = t.on_status;
       } else {
         pdlcOverlay.classList.remove('pdlc-clear');
@@ -615,7 +639,7 @@
         frostedBadge.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
         toggleBtnLabel.textContent = t.btn_on;
         statePill.textContent = t.off_pill;
-        statusDot.classList.remove('bg-[#8ba352]');
+        statusDot.classList.remove('bg-[#22d3ee]');
         statusDot.classList.add('bg-amber-500');
         statusText.textContent = t.off_status;
       }
@@ -654,11 +678,11 @@
     sceneBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         sceneBtns.forEach(b => {
-          b.classList.remove('bg-[#6b7f3e]', 'text-white', 'border-[#8ba352]');
+          b.classList.remove('bg-[#0891b2]', 'text-white', 'border-[#22d3ee]');
           b.classList.add('bg-zinc-900', 'text-zinc-300', 'border-zinc-800');
         });
         btn.classList.remove('bg-zinc-900', 'text-zinc-300', 'border-zinc-800');
-        btn.classList.add('bg-[#6b7f3e]', 'text-white', 'border-[#8ba352]');
+        btn.classList.add('bg-[#0891b2]', 'text-white', 'border-[#22d3ee]');
 
         currentScene = btn.getAttribute('data-scene');
         renderSimulatorState();
@@ -669,7 +693,6 @@
       applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
     });
 
-    // دعم فتح الرابط مباشرة بلغة محددة (?lang=en أو ?lang=ar)
     const urlLang = new URLSearchParams(window.location.search).get('lang');
     if (urlLang === 'en' || urlLang === 'ar') {
       applyLanguage(urlLang);
